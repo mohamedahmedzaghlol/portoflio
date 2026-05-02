@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { motion } from 'framer-motion'
+import photo from "../zaghlol.jpg"
 import Nav from './components/Nav'
 import Hero from './components/Hero'
 import About from './components/About'

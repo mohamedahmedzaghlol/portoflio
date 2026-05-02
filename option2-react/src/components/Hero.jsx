@@ -10,7 +10,7 @@ export default function Hero() {
         transition={{ duration: 0.8 }}
       >
         <h1>
-          Hi, I'm <span className="gradient-text">Your Name</span>
+          Hi, I'm <span className="gradient-text">Zaghlol</span>
         </h1>
         <p className="subtitle">Full-Stack Developer · UI/UX Enthusiast · Problem Solver</p>
         <motion.a 
