@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Creative Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="particles"></canvas>
+
+  <nav class="nav">
+    <div class="logo">CREATIVE</div>
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Work</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section id="hero" class="hero">
+    <h1 class="glitch" data-text="CREATIVE DEVELOPER">CREATIVE DEVELOPER</h1>
+    <p>Pushing boundaries with code & design</p>
+    <a href="#projects" class="btn-glow">Explore Work</a>
+  </section>
+
+  <section id="about" class="about">
+    <h2>About</h2>
+    <div class="about-grid">
+      <div class="avatar-box">🎨</div>
+      <div>
+        <p>I'm a creative developer specializing in interactive experiences, generative art, and experimental web design.</p>
+        <p>I blend code with creativity to build unique digital experiences.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="projects">
+    <h2>Selected Work</h2>
+    <div id="projectsGrid" class="projects-grid"></div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Let's Connect</h2>
+    <form id="contactForm" class="form">
+      <input type="text" placeholder="Name" required />
+      <input type="email" placeholder="Email" required />
+      <textarea placeholder="Message" rows="4" required></textarea>
+      <button type="submit" class="btn-glow">Send</button>
+    </form>
+    <p id="formMsg" class="hidden success">✅ Sent!</p>
+  </section>
+
+  <footer class="footer">
+    <div class="social">
+      <a href="https://github.com">GitHub</a>
+      <a href="https://dribbble.com">Dribbble</a>
+      <a href="https://twitter.com">Twitter</a>
+    </div>
+    <p>© 2025 Creative Portfolio</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
